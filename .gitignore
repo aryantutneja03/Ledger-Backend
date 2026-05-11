@@ -1,3 +1,8 @@
 node_modules/
 .env
 dist/
+Ledger-Frontend/node_modules
+Ledger-Frontend/.env
+Ledger-Frontend/.env.local
+Ledger-Frontend/dist
+Ledger-Frontend/.vite
